@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>uv</id>
+    <version>0.11.24</version>
+    <title>uv</title>
+    <authors>Astral</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <licenseUrl>https://github.com/astral-sh/uv/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://github.com/astral-sh/uv</projectUrl>
+    <iconUrl>https://astral.sh/static/apple-touch-icon.png</iconUrl>
+    <description>## Dev
+
+Ensure the directory name is `uv` for any command to run</description>
+    <tags>python package-manager installer resolver</tags>
+  </metadata>
+</package>

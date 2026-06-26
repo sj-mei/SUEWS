@@ -435,6 +435,7 @@ quick-test.ipynb
 
 # SUEWS output files at root
 /*.parquet
+output/supy_sample_SUEWS.csv
 
 # Build output
 docs/build/
